@@ -92,6 +92,8 @@ export default function ApiKeyModal({
               <input
                 id="gemini-key-input"
                 type={showGemini ? 'text' : 'password'}
+                spellCheck={false}
+                autoCapitalize="none"
                 value={geminiKey}
                 onChange={(e) => setGeminiKey(e.target.value)}
                 placeholder="AIzaSy..."
@@ -132,6 +134,8 @@ export default function ApiKeyModal({
               <input
                 id="sarvam-key-input"
                 type={showSarvam ? 'text' : 'password'}
+                spellCheck={false}
+                autoCapitalize="none"
                 value={sarvamKey}
                 onChange={(e) => setSarvamKey(e.target.value)}
                 placeholder="sarvam_..."
