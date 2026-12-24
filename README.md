@@ -19,3 +19,10 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000). Add a Gemini key to `.env` for live AI features. Set a Sarvam key to enable server-side voice playback. The app can fall back to browser speech synthesis when Sarvam is unavailable.
+
+## Verify a local checkout
+
+- Run `npm run lint` to check TypeScript.
+- Run `npm run build` to build the client and server.
+- Visit `/api/health` on the running server to check that the Express API responds.
+- Open **Test Scenarios** in the header to try a sample intake.
