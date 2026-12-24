@@ -8,13 +8,14 @@ MediKiosk supports multilingual outpatient intake, prescription and report scann
 
 [Open the original AI Studio project](https://ai.studio/apps/7b7a830b-1883-4b0f-a57e-0fc731ef6407).
 
-## Run Locally
+## Run locally
 
-**Prerequisites:**  Node.js
+Use Node.js 22.12 or later.
 
+```sh
+npm install
+cp .env.example .env
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Open [http://localhost:3000](http://localhost:3000). Add a Gemini key to `.env` for live AI features. Set a Sarvam key to enable server-side voice playback. The app can fall back to browser speech synthesis when Sarvam is unavailable.
