@@ -99,6 +99,7 @@ export default function ApiKeyModal({
               />
               <button
                 type="button"
+                aria-label={showGemini ? 'Hide Gemini API key' : 'Show Gemini API key'}
                 onClick={() => setShowGemini(!showGemini)}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
               >
@@ -138,6 +139,7 @@ export default function ApiKeyModal({
               />
               <button
                 type="button"
+                aria-label={showSarvam ? 'Hide Sarvam API key' : 'Show Sarvam API key'}
                 onClick={() => setShowSarvam(!showSarvam)}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
               >
