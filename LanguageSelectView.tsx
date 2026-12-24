@@ -134,7 +134,7 @@ export default function LanguageSelectView({
                         ? 'bg-amber-500 text-white animate-pulse'
                         : 'bg-slate-100 hover:bg-blue-100 text-slate-600 hover:text-blue-700'
                     }`}
-                    title="Hear audio preview"
+                    aria-label={`${isSelected && isPlayingAudio ? 'Stop' : 'Play'} ${lang.englishName} audio preview`}
                   >
                     {isSelected && isPlayingAudio ? (
                       <VolumeX className="w-4 h-4" />
