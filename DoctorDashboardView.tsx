@@ -1539,10 +1539,11 @@ export default function DoctorDashboardView({
 
             <form onSubmit={handleAddWalkinSubmit} className="space-y-3.5 text-xs">
               <div>
-                <label className="block font-bold text-slate-700 mb-1">Patient Full Name *</label>
+                <label htmlFor="walkin-name" className="block font-bold text-slate-700 mb-1">Patient Full Name *</label>
                 <input
                   type="text"
                   required
+                  id="walkin-name"
                   value={walkinName}
                   onChange={(e) => setWalkinName(e.target.value)}
                   placeholder="e.g. Anand Mahindra"
@@ -1552,17 +1553,19 @@ export default function DoctorDashboardView({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block font-bold text-slate-700 mb-1">Age (Years)</label>
+                  <label htmlFor="walkin-age" className="block font-bold text-slate-700 mb-1">Age (Years)</label>
                   <input
                     type="number"
+                    id="walkin-age"
                     value={walkinAge}
                     onChange={(e) => setWalkinAge(e.target.value)}
                     className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-slate-700 mb-1">Gender</label>
+                  <label htmlFor="walkin-gender" className="block font-bold text-slate-700 mb-1">Gender</label>
                   <select
+                    id="walkin-gender"
                     value={walkinGender}
                     onChange={(e) => setWalkinGender(e.target.value as any)}
                     className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -1575,9 +1578,10 @@ export default function DoctorDashboardView({
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 mb-1">Chief Presenting Complaint</label>
+                <label htmlFor="walkin-complaint" className="block font-bold text-slate-700 mb-1">Chief Presenting Complaint</label>
                 <input
                   type="text"
+                  id="walkin-complaint"
                   value={walkinComplaint}
                   onChange={(e) => setWalkinComplaint(e.target.value)}
                   placeholder="e.g. Severe headache with vomiting since morning"
