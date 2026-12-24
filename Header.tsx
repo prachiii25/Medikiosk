@@ -149,6 +149,7 @@ export default function Header({
             <div className="bg-slate-100 p-1 rounded-xl flex items-center border border-slate-200">
               <button
                 type="button"
+                aria-pressed={department === 'Allopathic'}
                 onClick={() => onDepartmentChange('Allopathic')}
                 className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all flex items-center gap-1 cursor-pointer ${
                   department === 'Allopathic'
@@ -162,6 +163,7 @@ export default function Header({
               </button>
               <button
                 type="button"
+                aria-pressed={department === 'AYUSH'}
                 onClick={() => onDepartmentChange('AYUSH')}
                 className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all flex items-center gap-1 cursor-pointer ${
                   department === 'AYUSH'
