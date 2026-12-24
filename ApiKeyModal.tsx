@@ -61,6 +61,7 @@ export default function ApiKeyModal({
           </div>
           <button
             type="button"
+            aria-label="Close API configuration"
             onClick={onClose}
             className="p-1.5 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-100 transition-colors cursor-pointer"
           >
