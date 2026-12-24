@@ -453,6 +453,7 @@ export default function DocumentScannerView({
                   <button
                     key={type}
                     type="button"
+                    aria-pressed={docType === type}
                     onClick={() => setDocType(type)}
                     className={`px-3 py-1 rounded-lg transition-colors cursor-pointer ${
                       docType === type
