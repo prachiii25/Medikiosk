@@ -340,7 +340,7 @@ export default function PhysicianSummaryView({
             className="bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold py-2 px-3 rounded-xl border border-slate-200 transition-colors flex items-center gap-1.5 cursor-pointer"
           >
             {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? 'Copied' : 'Copy'}</span>
+            <span aria-live="polite">{copied ? 'Copied' : 'Copy'}</span>
           </button>
 
           <button
