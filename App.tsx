@@ -683,6 +683,7 @@ export default function App() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6">
                   <div className="flex overflow-x-auto no-scrollbar gap-1.5 py-2">
                     <button
+                      aria-current={activeTab === 'dialogue'}
                       id="tab-dialogue"
                       type="button"
                       onClick={() => setActiveTab('dialogue')}
@@ -697,6 +698,7 @@ export default function App() {
                     </button>
 
                     <button
+                      aria-current={activeTab === 'upload' || activeTab === 'ocr'}
                       id="tab-upload"
                       type="button"
                       onClick={() => setActiveTab('upload')}
@@ -716,6 +718,7 @@ export default function App() {
                     </button>
 
                     <button
+                      aria-current={activeTab === 'patient-summary'}
                       id="tab-patient-summary"
                       type="button"
                       onClick={() => setActiveTab('patient-summary')}
@@ -730,6 +733,7 @@ export default function App() {
                     </button>
 
                     <button
+                      aria-current={activeTab === 'audit'}
                       id="tab-audit"
                       type="button"
                       onClick={() => {
