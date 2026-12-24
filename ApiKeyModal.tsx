@@ -159,7 +159,7 @@ export default function ApiKeyModal({
           <div className="flex items-start gap-2 p-2.5 bg-slate-50 rounded-xl border border-slate-200 text-slate-600 text-[11px]">
             <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
             <span>
-              Keys are stored locally in your browser session and sent securely to backend endpoints.
+              Keys are saved in this browser until you clear them and sent to the MediKiosk backend when needed.
             </span>
           </div>
 
