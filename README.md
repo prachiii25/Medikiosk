@@ -2,11 +2,11 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# MediKiosk OPD
 
-This contains everything you need to run your app locally.
+MediKiosk supports multilingual outpatient intake, prescription and report scanning, and a doctor desk for reviewing patient submissions.
 
-View your app in AI Studio: https://ai.studio/apps/7b7a830b-1883-4b0f-a57e-0fc731ef6407
+[Open the original AI Studio project](https://ai.studio/apps/7b7a830b-1883-4b0f-a57e-0fc731ef6407).
 
 ## Run Locally
 
