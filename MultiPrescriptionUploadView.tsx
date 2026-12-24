@@ -803,6 +803,7 @@ export default function MultiPrescriptionUploadView({
           </div>
           <button
             type="button"
+            aria-label="Dismiss upload confirmation"
             onClick={() => setSuccessBanner(null)}
             className="text-emerald-700 hover:text-emerald-900 p-1 cursor-pointer"
           >
@@ -820,6 +821,7 @@ export default function MultiPrescriptionUploadView({
           </div>
           <button
             type="button"
+            aria-label="Dismiss upload error"
             onClick={() => setErrorMessage(null)}
             className="text-amber-700 hover:text-amber-900 p-1 cursor-pointer"
           >
