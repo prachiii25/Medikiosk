@@ -1410,11 +1410,12 @@ export default function DoctorDashboardView({
 
                 {/* Clinical Notes & Examination Findings */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800">
+                  <label htmlFor="consultation-clinical-notes" className="block text-xs font-bold text-slate-800">
                     Clinical Examination Findings &amp; Doctor's Notes
                   </label>
                   <textarea
                     rows={3}
+                    id="consultation-clinical-notes"
                     value={clinicalNotes}
                     onChange={(e) => setClinicalNotes(e.target.value)}
                     placeholder="Document pulse, BP, SpO2, chest auscultation, systemic findings, clinical rationale..."
