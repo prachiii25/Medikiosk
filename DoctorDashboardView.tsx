@@ -1458,11 +1458,12 @@ export default function DoctorDashboardView({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 mb-1">
+                    <label htmlFor="consultation-follow-up" className="block text-xs font-bold text-slate-700 mb-1">
                       Next Follow-Up Timeline
                     </label>
                     <input
                       type="text"
+                      id="consultation-follow-up"
                       value={followUpDays}
                       onChange={(e) => setFollowUpDays(e.target.value)}
                       placeholder="e.g. 5 days / SOS in emergency"
