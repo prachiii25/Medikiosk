@@ -433,12 +433,13 @@ export default function AbhaLoginView({
 
             <form onSubmit={handleManualGuestSubmit} className="space-y-3">
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                <label htmlFor="guest-name" className="block text-xs font-semibold text-slate-700 mb-1">
                   Patient Full Name *
                 </label>
                 <input
                   type="text"
                   required
+                  id="guest-name"
                   value={manualName}
                   onChange={(e) => setManualName(e.target.value)}
                   placeholder="e.g. Ramesh Kumar"
@@ -448,11 +449,12 @@ export default function AbhaLoginView({
 
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1">Age</label>
+                  <label htmlFor="guest-age" className="block text-xs font-semibold text-slate-700 mb-1">Age</label>
                   <input
                     type="number"
                     min="1"
                     max="120"
+                    id="guest-age"
                     value={manualAge}
                     onChange={(e) => setManualAge(e.target.value)}
                     placeholder="e.g. 45"
@@ -460,8 +462,9 @@ export default function AbhaLoginView({
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1">Gender</label>
+                  <label htmlFor="guest-gender" className="block text-xs font-semibold text-slate-700 mb-1">Gender</label>
                   <select
+                    id="guest-gender"
                     value={manualGender}
                     onChange={(e) => setManualGender(e.target.value as any)}
                     className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs sm:text-sm text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500"
@@ -474,12 +477,13 @@ export default function AbhaLoginView({
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                <label htmlFor="guest-mobile" className="block text-xs font-semibold text-slate-700 mb-1">
                   Mobile Number (Optional)
                 </label>
                 <div className="relative">
                   <input
                     type="tel"
+                    id="guest-mobile"
                     value={manualMobile}
                     onChange={(e) => setManualMobile(e.target.value)}
                     placeholder="+91 98765 43210"
@@ -490,11 +494,12 @@ export default function AbhaLoginView({
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                <label htmlFor="guest-allergies" className="block text-xs font-semibold text-slate-700 mb-1">
                   Known Drug Allergies (If Any)
                 </label>
                 <input
                   type="text"
+                  id="guest-allergies"
                   value={manualAllergies}
                   onChange={(e) => setManualAllergies(e.target.value)}
                   placeholder="e.g. Penicillin, Sulfa drugs (leave blank if none)"
