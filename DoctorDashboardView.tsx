@@ -807,6 +807,7 @@ export default function DoctorDashboardView({
                 <button
                   key={f.id}
                   type="button"
+                  aria-pressed={filterStatus === f.id}
                   onClick={() => setFilterStatus(f.id)}
                   className={`px-2.5 py-1 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition-colors ${
                     filterStatus === f.id
