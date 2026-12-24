@@ -26,3 +26,12 @@ Open [http://localhost:3000](http://localhost:3000). Add a Gemini key to `.env` 
 - Run `npm run build` to build the client and server.
 - Visit `/api/health` on the running server to check that the Express API responds.
 - Open **Test Scenarios** in the header to try a sample intake.
+
+## Run a production build locally
+
+```sh
+npm run build
+npm start
+```
+
+The Express server serves the built client and the API on port 3000.
