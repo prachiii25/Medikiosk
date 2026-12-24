@@ -1203,11 +1203,12 @@ export default function DoctorDashboardView({
 
                 {/* Primary Diagnosis & Clinical Impression */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800">
+                  <label htmlFor="consultation-diagnosis" className="block text-xs font-bold text-slate-800">
                     Provisional / Final Diagnosis *
                   </label>
                   <input
                     type="text"
+                    id="consultation-diagnosis"
                     value={finalDiagnosis}
                     onChange={(e) => setFinalDiagnosis(e.target.value)}
                     placeholder="e.g. Acute Bronchial Asthma, Acute Viral Pharyngitis, Type 2 DM"
