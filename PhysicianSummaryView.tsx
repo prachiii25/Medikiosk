@@ -274,6 +274,7 @@ export default function PhysicianSummaryView({
         <div className="flex border-b sm:border-b-0 border-slate-200 gap-2">
           <button
             type="button"
+            aria-pressed={activeTab === 'sbar'}
             onClick={() => setActiveTab('sbar')}
             className={`pb-2 sm:pb-0 px-3 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTab === 'sbar'
@@ -290,6 +291,7 @@ export default function PhysicianSummaryView({
 
           <button
             type="button"
+            aria-pressed={activeTab === 'markdown'}
             onClick={() => setActiveTab('markdown')}
             className={`pb-2 sm:pb-0 px-3 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTab === 'markdown'
@@ -303,6 +305,7 @@ export default function PhysicianSummaryView({
 
           <button
             type="button"
+            aria-pressed={activeTab === 'json'}
             onClick={() => setActiveTab('json')}
             className={`pb-2 sm:pb-0 px-3 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTab === 'json'
@@ -316,6 +319,7 @@ export default function PhysicianSummaryView({
 
           <button
             type="button"
+            aria-pressed={activeTab === 'fhir'}
             onClick={() => setActiveTab('fhir')}
             className={`pb-2 sm:pb-0 px-3 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTab === 'fhir'
