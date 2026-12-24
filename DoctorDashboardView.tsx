@@ -1299,6 +1299,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-4">
                       <input
                         type="text"
+                        aria-label="Drug or formulation name"
                         value={newDrugName}
                         onChange={(e) => setNewDrugName(e.target.value)}
                         placeholder="Drug / Formulation Name"
@@ -1308,6 +1309,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-2">
                       <input
                         type="text"
+                        aria-label="Drug dose"
                         value={newDrugDose}
                         onChange={(e) => setNewDrugDose(e.target.value)}
                         placeholder="Dose (e.g. 500mg)"
@@ -1316,6 +1318,7 @@ export default function DoctorDashboardView({
                     </div>
                     <div className="sm:col-span-2">
                       <select
+                        aria-label="Dosing frequency"
                         value={newDrugFreq}
                         onChange={(e) => setNewDrugFreq(e.target.value)}
                         className="w-full bg-white border border-slate-300 rounded-xl px-2 py-2 text-xs text-slate-900 focus:outline-none focus:ring-1 focus:ring-blue-600"
@@ -1330,6 +1333,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-2">
                       <input
                         type="text"
+                        aria-label="Treatment duration"
                         value={newDrugDur}
                         onChange={(e) => setNewDrugDur(e.target.value)}
                         placeholder="Duration (e.g. 5 days)"
