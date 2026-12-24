@@ -1629,6 +1629,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close document preview"
                 onClick={() => setPreviewDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >
@@ -1727,6 +1728,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close OCR transcription"
                 onClick={() => setInspectTextDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >
@@ -1775,6 +1777,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close structured prescription summary"
                 onClick={() => setInspectStructuredDoc(null)}
                 className="p-1.5 text-slate-400 hover:text-slate-700 rounded-lg cursor-pointer"
               >
