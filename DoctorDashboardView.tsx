@@ -1373,6 +1373,7 @@ export default function DoctorDashboardView({
                         <button
                           key={lab}
                           type="button"
+                          aria-pressed={isSelected}
                           onClick={() => handleToggleLab(lab)}
                           className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1 ${
                             isSelected
