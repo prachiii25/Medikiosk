@@ -453,6 +453,7 @@ export default function DocumentScannerView({
                   <button
                     key={type}
                     type="button"
+                    aria-pressed={docType === type}
                     onClick={() => setDocType(type)}
                     className={`px-3 py-1 rounded-lg transition-colors cursor-pointer ${
                       docType === type
@@ -685,7 +686,7 @@ export default function DocumentScannerView({
                   <span>{ocrError}</span>
                 </div>
                 {onClearError && (
-                  <button type="button" onClick={onClearError} className="cursor-pointer text-rose-500">
+                  <button type="button" aria-label="Dismiss scan error" onClick={onClearError} className="cursor-pointer text-rose-500">
                     <X className="w-3.5 h-3.5" />
                   </button>
                 )}

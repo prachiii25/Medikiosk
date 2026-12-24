@@ -34,6 +34,13 @@ body {
   animation: shake 0.35s ease-in-out;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-shake {
+    animation: none;
+  }
+}
+
 @media print {
   @page {
     size: A4 portrait;

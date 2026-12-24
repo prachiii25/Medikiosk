@@ -2510,7 +2510,7 @@ ${sbar.recommendation.fhirResources.map((f) => `  - \`${f}\``).join("\n")}
 // VITE MIDDLEWARE SETUP
 // ==========================================
 async function startServer() {
-  if (process.env.NODE_ENV !== "production") {
+  if (process.env.NODE_ENV !== "production" && !process.argv.includes("--production")) {
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",

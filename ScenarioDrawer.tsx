@@ -30,6 +30,7 @@ export default function ScenarioDrawer({
           </div>
           <button
             type="button"
+            aria-label="Close test scenarios"
             onClick={onClose}
             className="p-1.5 text-slate-400 hover:text-slate-700 rounded-lg hover:bg-slate-100 transition-colors cursor-pointer"
           >

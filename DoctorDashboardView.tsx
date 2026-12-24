@@ -683,6 +683,7 @@ export default function DoctorDashboardView({
           <div className="bg-slate-100 p-1 rounded-xl flex items-center border border-slate-200 text-xs font-semibold">
             <button
               type="button"
+              aria-pressed={activeDepartment === 'Allopathic'}
               onClick={() => onDepartmentChange('Allopathic')}
               className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                 activeDepartment === 'Allopathic'
@@ -694,6 +695,7 @@ export default function DoctorDashboardView({
             </button>
             <button
               type="button"
+              aria-pressed={activeDepartment === 'AYUSH'}
               onClick={() => onDepartmentChange('AYUSH')}
               className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                 activeDepartment === 'AYUSH'
@@ -756,6 +758,7 @@ export default function DoctorDashboardView({
           </div>
           <button
             type="button"
+            aria-label="Dismiss save notification"
             onClick={() => setSaveSuccessNotice(null)}
             className="text-white/80 hover:text-white cursor-pointer"
           >
@@ -785,6 +788,7 @@ export default function DoctorDashboardView({
             <div className="relative">
               <input
                 type="text"
+                aria-label="Search patient queue"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search patient name, token, ABHA..."
@@ -805,6 +809,7 @@ export default function DoctorDashboardView({
                 <button
                   key={f.id}
                   type="button"
+                  aria-pressed={filterStatus === f.id}
                   onClick={() => setFilterStatus(f.id)}
                   className={`px-2.5 py-1 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition-colors ${
                     filterStatus === f.id
@@ -1148,6 +1153,7 @@ export default function DoctorDashboardView({
 
                 <button
                   type="button"
+                  aria-expanded={showTranscript}
                   onClick={() => setShowTranscript(!showTranscript)}
                   className="text-slate-500 hover:text-slate-800 font-semibold underline cursor-pointer text-xs"
                 >
@@ -1198,11 +1204,12 @@ export default function DoctorDashboardView({
 
                 {/* Primary Diagnosis & Clinical Impression */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800">
+                  <label htmlFor="consultation-diagnosis" className="block text-xs font-bold text-slate-800">
                     Provisional / Final Diagnosis *
                   </label>
                   <input
                     type="text"
+                    id="consultation-diagnosis"
                     value={finalDiagnosis}
                     onChange={(e) => setFinalDiagnosis(e.target.value)}
                     placeholder="e.g. Acute Bronchial Asthma, Acute Viral Pharyngitis, Type 2 DM"
@@ -1293,6 +1300,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-4">
                       <input
                         type="text"
+                        aria-label="Drug or formulation name"
                         value={newDrugName}
                         onChange={(e) => setNewDrugName(e.target.value)}
                         placeholder="Drug / Formulation Name"
@@ -1302,6 +1310,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-2">
                       <input
                         type="text"
+                        aria-label="Drug dose"
                         value={newDrugDose}
                         onChange={(e) => setNewDrugDose(e.target.value)}
                         placeholder="Dose (e.g. 500mg)"
@@ -1310,6 +1319,7 @@ export default function DoctorDashboardView({
                     </div>
                     <div className="sm:col-span-2">
                       <select
+                        aria-label="Dosing frequency"
                         value={newDrugFreq}
                         onChange={(e) => setNewDrugFreq(e.target.value)}
                         className="w-full bg-white border border-slate-300 rounded-xl px-2 py-2 text-xs text-slate-900 focus:outline-none focus:ring-1 focus:ring-blue-600"
@@ -1324,6 +1334,7 @@ export default function DoctorDashboardView({
                     <div className="sm:col-span-2">
                       <input
                         type="text"
+                        aria-label="Treatment duration"
                         value={newDrugDur}
                         onChange={(e) => setNewDrugDur(e.target.value)}
                         placeholder="Duration (e.g. 5 days)"
@@ -1363,6 +1374,7 @@ export default function DoctorDashboardView({
                         <button
                           key={lab}
                           type="button"
+                          aria-pressed={isSelected}
                           onClick={() => handleToggleLab(lab)}
                           className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1 ${
                             isSelected
@@ -1399,11 +1411,12 @@ export default function DoctorDashboardView({
 
                 {/* Clinical Notes & Examination Findings */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800">
+                  <label htmlFor="consultation-clinical-notes" className="block text-xs font-bold text-slate-800">
                     Clinical Examination Findings &amp; Doctor's Notes
                   </label>
                   <textarea
                     rows={3}
+                    id="consultation-clinical-notes"
                     value={clinicalNotes}
                     onChange={(e) => setClinicalNotes(e.target.value)}
                     placeholder="Document pulse, BP, SpO2, chest auscultation, systemic findings, clinical rationale..."
@@ -1446,11 +1459,12 @@ export default function DoctorDashboardView({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 mb-1">
+                    <label htmlFor="consultation-follow-up" className="block text-xs font-bold text-slate-700 mb-1">
                       Next Follow-Up Timeline
                     </label>
                     <input
                       type="text"
+                      id="consultation-follow-up"
                       value={followUpDays}
                       onChange={(e) => setFollowUpDays(e.target.value)}
                       placeholder="e.g. 5 days / SOS in emergency"
@@ -1517,6 +1531,7 @@ export default function DoctorDashboardView({
               </div>
               <button
                 type="button"
+                aria-label="Close emergency walk-in form"
                 onClick={() => setShowAddWalkinModal(false)}
                 className="text-slate-400 hover:text-slate-800 p-1 cursor-pointer"
               >
@@ -1526,10 +1541,11 @@ export default function DoctorDashboardView({
 
             <form onSubmit={handleAddWalkinSubmit} className="space-y-3.5 text-xs">
               <div>
-                <label className="block font-bold text-slate-700 mb-1">Patient Full Name *</label>
+                <label htmlFor="walkin-name" className="block font-bold text-slate-700 mb-1">Patient Full Name *</label>
                 <input
                   type="text"
                   required
+                  id="walkin-name"
                   value={walkinName}
                   onChange={(e) => setWalkinName(e.target.value)}
                   placeholder="e.g. Anand Mahindra"
@@ -1539,17 +1555,19 @@ export default function DoctorDashboardView({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block font-bold text-slate-700 mb-1">Age (Years)</label>
+                  <label htmlFor="walkin-age" className="block font-bold text-slate-700 mb-1">Age (Years)</label>
                   <input
                     type="number"
+                    id="walkin-age"
                     value={walkinAge}
                     onChange={(e) => setWalkinAge(e.target.value)}
                     className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-slate-700 mb-1">Gender</label>
+                  <label htmlFor="walkin-gender" className="block font-bold text-slate-700 mb-1">Gender</label>
                   <select
+                    id="walkin-gender"
                     value={walkinGender}
                     onChange={(e) => setWalkinGender(e.target.value as any)}
                     className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -1562,9 +1580,10 @@ export default function DoctorDashboardView({
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 mb-1">Chief Presenting Complaint</label>
+                <label htmlFor="walkin-complaint" className="block font-bold text-slate-700 mb-1">Chief Presenting Complaint</label>
                 <input
                   type="text"
+                  id="walkin-complaint"
                   value={walkinComplaint}
                   onChange={(e) => setWalkinComplaint(e.target.value)}
                   placeholder="e.g. Severe headache with vomiting since morning"
@@ -1613,6 +1632,7 @@ export default function DoctorDashboardView({
               <span className="font-bold text-slate-900 text-sm truncate">{previewDoc.name}</span>
               <button
                 type="button"
+                aria-label="Close attached document preview"
                 onClick={() => setPreviewDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >

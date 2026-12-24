@@ -803,6 +803,7 @@ export default function MultiPrescriptionUploadView({
           </div>
           <button
             type="button"
+            aria-label="Dismiss upload confirmation"
             onClick={() => setSuccessBanner(null)}
             className="text-emerald-700 hover:text-emerald-900 p-1 cursor-pointer"
           >
@@ -816,10 +817,11 @@ export default function MultiPrescriptionUploadView({
         <div className="p-3.5 bg-amber-50 border border-amber-300 rounded-2xl text-xs text-amber-950 flex items-center justify-between gap-3 animate-in fade-in">
           <div className="flex items-center gap-2.5">
             <AlertCircle className="w-5 h-5 text-amber-600 shrink-0" />
-            <span>{errorMessage}</span>
+            <span role="alert">{errorMessage}</span>
           </div>
           <button
             type="button"
+            aria-label="Dismiss upload error"
             onClick={() => setErrorMessage(null)}
             className="text-amber-700 hover:text-amber-900 p-1 cursor-pointer"
           >
@@ -1183,29 +1185,32 @@ export default function MultiPrescriptionUploadView({
             className="p-4 bg-slate-50 border border-slate-200 rounded-2xl grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs"
           >
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Medicine Name *</label>
+              <label htmlFor="upload-medicine-name" className="font-bold text-slate-700 block mb-1">Medicine Name *</label>
               <input
                 type="text"
                 required
                 placeholder="e.g. Tab Pantoprazole"
+                id="upload-medicine-name"
                 value={newMedName}
                 onChange={(e) => setNewMedName(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
             </div>
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Dosage</label>
+              <label htmlFor="upload-medicine-dosage" className="font-bold text-slate-700 block mb-1">Dosage</label>
               <input
                 type="text"
                 placeholder="e.g. 40mg / 1 tab"
+                id="upload-medicine-dosage"
                 value={newMedDosage}
                 onChange={(e) => setNewMedDosage(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
             </div>
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Timing / Frequency</label>
+              <label htmlFor="upload-medicine-frequency" className="font-bold text-slate-700 block mb-1">Timing / Frequency</label>
               <select
+                id="upload-medicine-frequency"
                 value={newMedFrequency}
                 onChange={(e) => setNewMedFrequency(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -1627,6 +1632,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close document preview"
                 onClick={() => setPreviewDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >
@@ -1725,6 +1731,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close OCR transcription"
                 onClick={() => setInspectTextDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >
@@ -1773,6 +1780,7 @@ export default function MultiPrescriptionUploadView({
               </div>
               <button
                 type="button"
+                aria-label="Close structured prescription summary"
                 onClick={() => setInspectStructuredDoc(null)}
                 className="p-1.5 text-slate-400 hover:text-slate-700 rounded-lg cursor-pointer"
               >

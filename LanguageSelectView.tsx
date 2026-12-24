@@ -103,12 +103,20 @@ export default function LanguageSelectView({
             <div
               key={lang.code}
               onClick={() => setSelected(lang)}
-              className={`p-4 rounded-2xl border transition-all cursor-pointer flex flex-col justify-between relative group ${
+              className={`p-4 rounded-2xl border transition-all cursor-pointer flex flex-col justify-between relative group has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-blue-600 ${
                 isSelected
                   ? 'bg-blue-50/80 border-blue-600 ring-2 ring-blue-500/30 shadow-md'
                   : 'bg-white hover:bg-slate-50/80 border-slate-200 hover:border-slate-300 shadow-xs'
               }`}
             >
+              <input
+                type="radio"
+                name="kiosk-language"
+                className="sr-only"
+                aria-label={lang.englishName}
+                checked={isSelected}
+                onChange={() => setSelected(lang)}
+              />
               <div className="flex items-start justify-between mb-3">
                 <div>
                   <div className="text-xl font-bold text-slate-900 group-hover:text-blue-700 transition-colors">
@@ -134,7 +142,7 @@ export default function LanguageSelectView({
                         ? 'bg-amber-500 text-white animate-pulse'
                         : 'bg-slate-100 hover:bg-blue-100 text-slate-600 hover:text-blue-700'
                     }`}
-                    title="Hear audio preview"
+                    aria-label={`${isSelected && isPlayingAudio ? 'Stop' : 'Play'} ${lang.englishName} audio preview`}
                   >
                     {isSelected && isPlayingAudio ? (
                       <VolumeX className="w-4 h-4" />

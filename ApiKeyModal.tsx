@@ -61,6 +61,7 @@ export default function ApiKeyModal({
           </div>
           <button
             type="button"
+            aria-label="Close API configuration"
             onClick={onClose}
             className="p-1.5 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-100 transition-colors cursor-pointer"
           >
@@ -91,6 +92,8 @@ export default function ApiKeyModal({
               <input
                 id="gemini-key-input"
                 type={showGemini ? 'text' : 'password'}
+                spellCheck={false}
+                autoCapitalize="none"
                 value={geminiKey}
                 onChange={(e) => setGeminiKey(e.target.value)}
                 placeholder="AIzaSy..."
@@ -98,6 +101,7 @@ export default function ApiKeyModal({
               />
               <button
                 type="button"
+                aria-label={showGemini ? 'Hide Gemini API key' : 'Show Gemini API key'}
                 onClick={() => setShowGemini(!showGemini)}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
               >
@@ -130,6 +134,8 @@ export default function ApiKeyModal({
               <input
                 id="sarvam-key-input"
                 type={showSarvam ? 'text' : 'password'}
+                spellCheck={false}
+                autoCapitalize="none"
                 value={sarvamKey}
                 onChange={(e) => setSarvamKey(e.target.value)}
                 placeholder="sarvam_..."
@@ -137,6 +143,7 @@ export default function ApiKeyModal({
               />
               <button
                 type="button"
+                aria-label={showSarvam ? 'Hide Sarvam API key' : 'Show Sarvam API key'}
                 onClick={() => setShowSarvam(!showSarvam)}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
               >
@@ -152,7 +159,7 @@ export default function ApiKeyModal({
           <div className="flex items-start gap-2 p-2.5 bg-slate-50 rounded-xl border border-slate-200 text-slate-600 text-[11px]">
             <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
             <span>
-              Keys are stored locally in your browser session and sent securely to backend endpoints.
+              Keys are saved in this browser until you clear them and sent to the MediKiosk backend when needed.
             </span>
           </div>
 
