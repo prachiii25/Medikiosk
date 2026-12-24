@@ -758,6 +758,7 @@ export default function DoctorDashboardView({
           </div>
           <button
             type="button"
+            aria-label="Dismiss save notification"
             onClick={() => setSaveSuccessNotice(null)}
             className="text-white/80 hover:text-white cursor-pointer"
           >
@@ -1530,6 +1531,7 @@ export default function DoctorDashboardView({
               </div>
               <button
                 type="button"
+                aria-label="Close emergency walk-in form"
                 onClick={() => setShowAddWalkinModal(false)}
                 className="text-slate-400 hover:text-slate-800 p-1 cursor-pointer"
               >
@@ -1630,6 +1632,7 @@ export default function DoctorDashboardView({
               <span className="font-bold text-slate-900 text-sm truncate">{previewDoc.name}</span>
               <button
                 type="button"
+                aria-label="Close attached document preview"
                 onClick={() => setPreviewDoc(null)}
                 className="p-1 text-slate-400 hover:text-slate-800 rounded-lg cursor-pointer"
               >
