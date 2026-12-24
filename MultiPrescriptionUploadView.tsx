@@ -817,7 +817,7 @@ export default function MultiPrescriptionUploadView({
         <div className="p-3.5 bg-amber-50 border border-amber-300 rounded-2xl text-xs text-amber-950 flex items-center justify-between gap-3 animate-in fade-in">
           <div className="flex items-center gap-2.5">
             <AlertCircle className="w-5 h-5 text-amber-600 shrink-0" />
-            <span>{errorMessage}</span>
+            <span role="alert">{errorMessage}</span>
           </div>
           <button
             type="button"
