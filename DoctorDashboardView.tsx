@@ -683,6 +683,7 @@ export default function DoctorDashboardView({
           <div className="bg-slate-100 p-1 rounded-xl flex items-center border border-slate-200 text-xs font-semibold">
             <button
               type="button"
+              aria-pressed={activeDepartment === 'Allopathic'}
               onClick={() => onDepartmentChange('Allopathic')}
               className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                 activeDepartment === 'Allopathic'
@@ -694,6 +695,7 @@ export default function DoctorDashboardView({
             </button>
             <button
               type="button"
+              aria-pressed={activeDepartment === 'AYUSH'}
               onClick={() => onDepartmentChange('AYUSH')}
               className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                 activeDepartment === 'AYUSH'
