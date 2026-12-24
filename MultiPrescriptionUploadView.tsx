@@ -1185,29 +1185,32 @@ export default function MultiPrescriptionUploadView({
             className="p-4 bg-slate-50 border border-slate-200 rounded-2xl grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs"
           >
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Medicine Name *</label>
+              <label htmlFor="upload-medicine-name" className="font-bold text-slate-700 block mb-1">Medicine Name *</label>
               <input
                 type="text"
                 required
                 placeholder="e.g. Tab Pantoprazole"
+                id="upload-medicine-name"
                 value={newMedName}
                 onChange={(e) => setNewMedName(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
             </div>
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Dosage</label>
+              <label htmlFor="upload-medicine-dosage" className="font-bold text-slate-700 block mb-1">Dosage</label>
               <input
                 type="text"
                 placeholder="e.g. 40mg / 1 tab"
+                id="upload-medicine-dosage"
                 value={newMedDosage}
                 onChange={(e) => setNewMedDosage(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
             </div>
             <div>
-              <label className="font-bold text-slate-700 block mb-1">Timing / Frequency</label>
+              <label htmlFor="upload-medicine-frequency" className="font-bold text-slate-700 block mb-1">Timing / Frequency</label>
               <select
+                id="upload-medicine-frequency"
                 value={newMedFrequency}
                 onChange={(e) => setNewMedFrequency(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
