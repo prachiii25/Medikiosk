@@ -514,6 +514,7 @@ export default function KioskIntakeView({
             {/* Input text */}
             <input
               type="text"
+              aria-label="Enter a symptom or reply"
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
               placeholder={
