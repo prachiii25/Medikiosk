@@ -787,6 +787,7 @@ export default function DoctorDashboardView({
             <div className="relative">
               <input
                 type="text"
+                aria-label="Search patient queue"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search patient name, token, ABHA..."
