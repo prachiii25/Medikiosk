@@ -316,6 +316,7 @@ export default function KioskIntakeView({
           {onChangeLanguage && (
             <button
               type="button"
+              aria-label={`Change language, currently ${selectedLanguage.name}`}
               onClick={onChangeLanguage}
               className="text-xs bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 font-semibold px-2.5 py-1.5 rounded-xl border border-slate-200 flex items-center gap-1.5 transition-colors cursor-pointer"
             >
