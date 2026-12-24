@@ -1152,6 +1152,7 @@ export default function DoctorDashboardView({
 
                 <button
                   type="button"
+                  aria-expanded={showTranscript}
                   onClick={() => setShowTranscript(!showTranscript)}
                   className="text-slate-500 hover:text-slate-800 font-semibold underline cursor-pointer text-xs"
                 >
